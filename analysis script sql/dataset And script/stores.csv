@@ -1,0 +1,6 @@
+﻿StoreID,StoreName,CityName,StoreFormat,OpenDate,SeatingCapacity
+STR-RUH-01,Olaya Cafe,Riyadh,Cafe,2022-03-01,40
+STR-RUH-02,Northern Ring Drive-thru,Riyadh,Drive-thru,2023-05-14,6
+STR-JED-01,Corniche Cafe,Jiddah,Cafe,2022-09-10,40
+STR-RUH-03,Mall Kiosk Riyadh,riyadh,Kiosk,2025-04-15,0
+STR-KHO-01,Khobar Drive-thru,Al-Khobar,Drive-thru,2026-01-10,6

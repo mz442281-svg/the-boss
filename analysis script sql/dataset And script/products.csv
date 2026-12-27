@@ -1,0 +1,32 @@
+﻿ProductID,ProductName,Category,ListPrice2025,ListPrice2026,UnitCost
+PRD-001,Espresso,Hot Coffee,11.0,12.0,2.6
+PRD-002,Americano,Hot Coffee,15.0,16.0,3.0
+PRD-003,Cappuccino,hot coffee,19.0,21.0,4.6
+PRD-004,Latte,Hot Coffee,20.0,22.0,5.0
+PRD-005,Flat White,Hot Coffee,20.0,22.0,4.8
+PRD-006,Spanish Latte,Hot Coffee,22.0,24.0,5.6
+PRD-007,V60 Pour Over,Hot Coffee ,24.0,26.0,6.0
+PRD-008,Saudi Coffee Dallah,Hot Coffee,28.0,30.0,6.5
+PRD-009,Iced Latte,Cold Coffee,21.0,23.0,5.4
+PRD-010,Iced Spanish Latte,Cold Coffee,23.0,25.0,6.0
+PRD-011,Cold Brew,COLD COFFEE,21.0,23.0,4.2
+PRD-012,Iced Americano,Cold Coffee,16.0,17.0,3.2
+PRD-013,Caramel Frappe,Cold coffee,24.0,26.0,6.8
+PRD-014,Karak Tea,Tea & Others,10.0,10.0,2.0
+PRD-015,Hibiscus Iced Tea,Tea & Others,14.0,14.0,2.4
+PRD-016,Matcha Latte,Tea & Others,23.0,23.0,
+PRD-017,Hot Chocolate,Tea & Others,18.0,18.0,4.5
+PRD-018,Fresh Orange Juice,Tea & Others,17.0,17.0,5.5
+PRD-019,Mineral Water,Tea & Others,3.0,3.0,0.9
+PRD-020,Butter Croissant,Bakery,10.0,10.0,3.8
+PRD-021,Zaatar Croissant,Bakery,12.0,12.0,4.4
+PRD-022,Cheese Croissant,bakery,13.0,13.0,5.0
+PRD-023,Cinnamon Roll,Bakery,14.0,14.0,4.9
+PRD-024,Blueberry Muffin,Bakery,12.0,12.0,4.3
+PRD-025,Halloumi Sandwich,Sandwiches,24.0,24.0,
+PRD-026,Turkey & Cheese Sandwich,Sandwiches,26.0,26.0,11.8
+PRD-027,Chocolate Cookie,Desserts,9.0,9.0,2.9
+PRD-028,Brownie, Desserts,13.0,13.0,4.2
+PRD-029,San Sebastian Cheesecake,Desserts,26.0,26.0,9.5
+PRD-030,Kunafa Cup,Desserts,19.0,19.0,
+PRD-031,Premium Dates Box,Desserts,35.0,35.0,14.0
